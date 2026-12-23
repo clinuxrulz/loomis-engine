@@ -1,0 +1,13 @@
+loomis_project = 1
+name = Loomis Editor Demo
+scene = scenes/main.scene
+scene = scenes/level2.scene
+script = jelly = scripts/jelly.luau
+script = pickup = scripts/pickup.luau
+model = crate = models/crate.lmdef
+texture = reference = assets/reference.ppm
+texture = tiles_png = assets/tiles.png
+tileset = island = assets/island.tileset
+tilemap = island_map = assets/island.tilemap
+mesh = pyramid = assets/pyramid.obj
+sound = blip = assets/blip.wav
